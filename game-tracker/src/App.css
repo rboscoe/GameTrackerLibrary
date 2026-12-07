@@ -1,0 +1,99 @@
+/* Main page layout */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Login and registration areas */
+#loginArea, #registerArea {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Login and registration forms */
+#loginContainer, #registerContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Library and game areas */
+#libraryArea, #gameArea {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Individual library and game entries */
+#libraryList > div, #gameList > div {
+    background-color: lightblue;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+/* Library and game forms */
+#libraryContainer, #gameContainer {
+    background-color: whitesmoke;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Center game headings */
+#gameArea h3 {
+    text-align: center;
+}
+
+/* Library and game information */
+#libraryList p, #gameList p {
+    margin: 8px 0;
+}
+
+/* Center library and game titles */
+.entryTitles {
+    text-align: center;
+}
+
+/* Library grid layout */
+#libraryList {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 90%;
+    margin: auto;
+}
+
+/* Game grid layout */
+#gameList {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+/* Spacing between entries */
+#libraryList > div, #gameList > div {
+    margin: 10px;
+}
+
+/* Layout for smaller screens */
+@media screen and (max-width: 1000px) {
+    #gameList {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Layout for mobile screens */
+@media screen and (max-width: 600px) {
+    #libraryList, #gameList {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,51 @@
+/* Overall page styling */
+body {
+    background-color: lightgray;
+    color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Main page heading */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Section headings */
+h2, h3 {
+    color: darkblue;
+}
+
+/* Button styling */
+button {
+    background-color: darkblue;
+    color: white;
+    border: 1px solid darkblue;
+    border-radius: 5px;
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: black;
+}
+
+/* Form input styling */
+input, select {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Link styling */
+a {
+    color: darkblue;
+}
+
+a:hover {
+    color: royalblue;
+}
